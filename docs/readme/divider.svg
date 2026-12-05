@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="48">
+  <!-- The README section divider: a hairline fading out at both ends, a diamond in the middle.
+       No viewBox, so it stretches to any width without distorting. The line sits at y=33, not the
+       middle: GitHub leaves less room above the image than below it (before the next heading and its
+       letters), and at 33 the visible gap is 50 px on both sides (measured on the rendered page). -->
+  <defs>
+    <linearGradient id="fade">
+      <stop offset="0" stop-color="#6b8fe0" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#6b8fe0" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#6b8fe0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glow">
+      <stop offset="0" stop-color="#6b8fe0" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#6b8fe0" stop-opacity="1"/>
+      <stop offset="1" stop-color="#6b8fe0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="32.5" width="100%" height="1" fill="url(#fade)"/>
+  <svg x="50%" y="33" overflow="visible">
+    <rect x="-60" y="-0.5" width="120" height="1" fill="url(#glow)"/>
+    <path d="M0 -5 L5 0 L0 5 L-5 0 Z" fill="#6b8fe0"/>
+  </svg>
+</svg>
